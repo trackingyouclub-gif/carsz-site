@@ -226,16 +226,8 @@
     section{padding:76px 0;}
     .step{gap:16px;}
   }
-  /* ---------- Especialista tributário ---------- */
-  #especialista{background:#fff;}
-  .esp-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;max-width:980px;margin:0 auto 34px;}
-  .esp-card{border:1px solid var(--line);border-radius:16px;padding:24px;background:#fff;}
-  .esp-card .ic{font-size:28px;line-height:1;}
-  .esp-card h3{margin:10px 0 6px;font-size:18px;}
-  .esp-card p{color:var(--ink-soft);font-size:14.5px;}
-  .esp-cta{text-align:center;}
-  .esp-cta small{display:block;color:var(--ink-soft);font-size:13px;margin-top:10px;}
-  @media (max-width:800px){ .esp-grid{grid-template-columns:1fr;} }
+  #especialista{scroll-margin-top:110px;}
+  .esp-btn{margin-top:16px;padding:11px 20px;font-size:14px;}
   @media (prefers-reduced-motion:reduce){
     *{animation:none!important;transition:none!important;}
   }
@@ -356,6 +348,7 @@
         <div class="benefit-card"><div class="plate-mini"><span class="flag"></span>SEG</div><h3>Seguro total</h3><p>Cobertura completa do veículo contra colisão, roubo e furto — rode tranquilo, sem se preocupar em arcar sozinho com imprevistos.</p></div>
         <div class="benefit-card"><div class="plate-mini"><span class="flag"></span>SUP</div><h3>Assistência 24h</h3><p>Guincho, chaveiro e suporte disponíveis a qualquer hora, todos os dias — inclusive de madrugada e fins de semana.</p></div>
         <div class="benefit-card"><div class="plate-mini"><span class="flag"></span>APP</div><h3>App do Motorista</h3><p>Seu canal direto com a CARSZ, na palma da mão:</p><ul class="app-list"><li>Acesso rápido, 24h por dia</li><li>Tudo do seu aluguel em um só lugar</li><li>Solicitações sem fila e sem burocracia</li><li>Atendimento mais ágil</li></ul></div>
+        <div class="benefit-card" id="especialista"><div class="plate-mini"><span class="flag"></span>TRIB</div><h3>Especialista tributário</h3><p>Para qualquer motorista de aplicativo, mesmo sem ser cliente da Carsz. Tire suas dúvidas sobre a nova reforma tributária:</p><ul class="app-list"><li>Diagnóstico do seu caso</li><li>Organização e documentos (CNPJ, ganhos e despesas)</li><li>Acompanhamento conforme a regulamentação</li></ul><a href="https://wa.me/5511966114872?text=Tenho%20d%C3%BAvidas%20sobre%20a%20nova%20reforma%2C%20vim%20pelo%20site%20da%20locadora%20Carsz" target="_blank" rel="noopener" class="btn btn-amber esp-btn">Falar com o especialista</a></div>
       </div>
     </div>
   </section>
@@ -383,23 +376,6 @@
         </div>
       </div>
       <p class="platforms-disclaimer">Uber, 99 e inDrive são marcas registradas de suas respectivas empresas. A Carsz não possui vínculo, parceria ou afiliação oficial com essas plataformas.</p>
-    </div>
-  </section>
-
-  <!-- ESPECIALISTA TRIBUTÁRIO -->
-  <section id="especialista">
-    <div class="wrap">
-      <div class="section-head center">
-        <div class="eyebrow" style="background:rgba(255,184,0,0.12);border-color:rgba(255,184,0,0.3);color:#7a5600">Atendimento para qualquer motorista de aplicativo</div>
-        <h2>Especialista tributário para motoristas de aplicativo</h2>
-        <p>Tire suas dúvidas sobre a nova reforma tributária e saiba o que muda para quem roda com Uber, 99 e inDrive. Você não precisa ser cliente da Carsz.</p>
-      </div>
-      <div class="esp-grid">
-        <div class="esp-card"><div class="ic">📑</div><h3>Diagnóstico do seu caso</h3><p>Analisamos como você trabalha hoje e o que a reforma muda no seu bolso.</p></div>
-        <div class="esp-card"><div class="ic">🧾</div><h3>Organização e documentos</h3><p>Abertura/regularização de CNPJ, controle de ganhos e despesas.</p></div>
-        <div class="esp-card"><div class="ic">🤝</div><h3>Acompanhamento</h3><p>Orientação contínua conforme as regras forem sendo regulamentadas.</p></div>
-      </div>
-      <div class="esp-cta"><a href="https://wa.me/5511966114872?text=Tenho%20d%C3%BAvidas%20sobre%20a%20nova%20reforma%2C%20vim%20pelo%20site%20da%20locadora%20Carsz" target="_blank" rel="noopener" class="btn btn-amber" style="font-size:16px">Falar com o especialista</a><small>Atendimento pelo WhatsApp — qualquer motorista pode contratar</small></div>
     </div>
   </section>
 
