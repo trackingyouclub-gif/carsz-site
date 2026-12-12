@@ -243,6 +243,17 @@
   .esp-box .btn{width:100%;}
   .esp-err{color:#b91c1c;font-size:13px;margin:-4px 0 10px;display:none;}
   .esp-x{position:absolute;right:12px;top:8px;background:none;border:none;font-size:26px;cursor:pointer;color:#6b7280;}
+  /* ---------- Seguro Loovi ---------- */
+  #loovi{background:var(--navy);color:#fff;padding:90px 0;scroll-margin-top:80px;}
+  .lv-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;}
+  #loovi h2{font-size:clamp(30px,4vw,44px);margin:14px 0;color:#fff;}
+  #loovi p{color:#B9C2D2;font-size:17px;margin-bottom:22px;}
+  #loovi p b{color:#fff;}
+  .lv-card{background:var(--navy-2);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:28px;}
+  .lv-card h3{font-size:19px;margin-bottom:14px;color:#fff;}
+  .lv-card .app-list{color:#C6CEDB;font-size:15px;}
+  @media (max-width:800px){ .lv-grid{grid-template-columns:1fr;gap:28px;} #loovi{padding:64px 0;} }
+  @media (max-width:1100px){ .nav-links{gap:18px;} }
   #especialista{scroll-margin-top:110px;}
   .esp-btn{margin-top:16px;padding:11px 20px;font-size:14px;}
   @media (prefers-reduced-motion:reduce){
@@ -266,7 +277,8 @@
       <a href="#frota">Frota</a>
       <a href="#depoimentos">Depoimentos</a>
       <a href="#faq">Dúvidas</a>
-      <a href="#especialista" style="color:#FFB800;font-weight:700">Especialista tributário</a>
+      <a href="#especialista" style="color:#FFB800;font-weight:700">Especialista</a>
+      <a href="#loovi">Seguro Loovi</a>
     </nav>
     <div class="nav-actions">
       <a href="https://manutencao.carsz.com.br/motorista.html" target="_blank" rel="noopener" class="btn btn-driver">Área do Motorista</a>
@@ -393,6 +405,22 @@
         </div>
       </div>
       <p class="platforms-disclaimer">Uber, 99 e inDrive são marcas registradas de suas respectivas empresas. A Carsz não possui vínculo, parceria ou afiliação oficial com essas plataformas.</p>
+    </div>
+  </section>
+
+  <!-- SEGURO LOOVI -->
+  <section id="loovi">
+    <div class="wrap lv-grid">
+      <div>
+        <div class="eyebrow" style="background:rgba(255,184,0,0.12);border-color:rgba(255,184,0,0.3);color:#FFB800">Executivos Loovi</div>
+        <h2>Seguro Loovi para o seu carro também</h2>
+        <p>A frota da Carsz é coberta pelo seguro Loovi e nós somos <b>executivos Loovi</b>. Se você tem carro próprio, faça uma cotação do seu seguro com a gente — com ou sem aluguel na Carsz.</p>
+        <a href="https://loovi.com.br/RighsZwkyHtratasR3eMsg?utm_source=escvir&utm_medium=meusite" target="_blank" rel="noopener sponsored" class="btn btn-amber" id="looviBtn">Cotar meu seguro</a>
+      </div>
+      <div class="lv-card">
+        <h3>Por que cotar com a Carsz?</h3>
+        <ul class="app-list"><li>Frota Carsz coberta pelo seguro Loovi</li><li>Atendimento direto com executivos Loovi</li><li>Cotação do seguro online, rápida e sem compromisso</li><li>Para qualquer motorista, com ou sem carro locado</li></ul>
+      </div>
     </div>
   </section>
 
