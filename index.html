@@ -267,6 +267,32 @@
   .lv-card .app-list li{margin-top:12px;}
   .lv-card .app-list b{color:#fff;}
   @media (max-width:800px){ .lv-grid{grid-template-columns:1fr;gap:28px;} #loovi{padding:64px 0;} }
+
+  /* ---------- Cores das marcas parceiras ---------- */
+  .pc{position:relative;overflow:hidden;}
+  .pc-brand{display:flex;align-items:center;gap:8px;margin-bottom:16px;font-weight:800;letter-spacing:.5px;font-size:19px;}
+  .pc-brand small{font-weight:400;font-size:12px;opacity:.8;letter-spacing:0;}
+  .pc-brand .pin{width:20px;height:20px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:#2FAF62;display:inline-block;margin-right:4px;}
+  .pc-lo,.pc-tr{border:none;color:#fff;}
+  .pc-lo h3,.pc-tr h3{color:#fff;}
+  .pc-lo{background:linear-gradient(155deg,#1C1B3D 0%,#2D3AA8 55%,#4C6BF8 100%);}
+  .pc-lo p{color:#D9E0FF;} .pc-lo li{color:#fff;} .pc-lo li:before{color:#84FAAC;}
+  .pc-lo .pc-tag{background:rgba(132,250,172,.18);color:#84FAAC;}
+  .pc-lo .btn{background:#84FAAC;color:#1A1E1F;border-color:#84FAAC;}
+  .pc-lo:after{content:"";position:absolute;right:-60px;top:-60px;width:180px;height:180px;border-radius:50%;background:radial-gradient(circle,rgba(218,173,255,.35),transparent 70%);pointer-events:none;}
+  .pc-tr{background:#222;border:1px solid #333;}
+  .pc-tr p{color:#DDD;} .pc-tr li{color:#fff;} .pc-tr li:before{color:#2FAF62;}
+  .pc-tr .pc-tag{background:rgba(47,175,98,.18);color:#2FAF62;}
+  .pc-tr .btn{background:#2FAF62;color:#fff;border-color:#2FAF62;}
+  .pc-tr:after{content:"";position:absolute;right:-70px;bottom:-70px;width:200px;height:200px;border-radius:50%;border:2px solid rgba(47,175,98,.25);box-shadow:0 0 0 22px rgba(47,175,98,.06);pointer-events:none;}
+  .pc-es .pc-brand{color:var(--navy);}
+  /* Seção Loovi */
+  #loovi{background:linear-gradient(135deg,#14143A,#2A2F6B 60%,#3A4BD0);}
+  #loovi p{color:#D9E0FF;}
+  .lv-card{background:rgba(255,255,255,.08);border:1px solid rgba(218,173,255,.35);}
+  .lv-card .app-list{color:#E0E0FF;}
+  .lv-card .app-list li:before{color:#84FAAC;}
+  #loovi .btn-amber{background:#84FAAC;color:#1A1E1F;border-color:#84FAAC;}
   @media (max-width:1100px){ .nav-links{gap:18px;} }
   .esp-btn{margin-top:16px;padding:11px 20px;font-size:14px;}
   @media (prefers-reduced-motion:reduce){
@@ -429,9 +455,9 @@
         <p>Além do aluguel, a Carsz reúne parceiros para proteger e organizar o seu trabalho. Abertos a qualquer motorista, com ou sem carro locado.</p>
       </div>
       <div class="pc-grid reveal">
-        <div class="pc"><span class="pc-tag">Seguro</span><h3>Seguro Loovi</h3><p>Somos executivos autorizados Loovi.</p><ul><li>Frota Carsz coberta pelo seguro Loovi</li><li>Mais cupons de desconto</li><li>Experiência real com sinistros</li></ul><a href="https://loovi.com.br/RighsZwkyHtratasR3eMsg?utm_source=escvir&utm_medium=meusite" target="_blank" rel="noopener sponsored" class="btn btn-amber">Cotar meu seguro</a></div>
-        <div class="pc"><span class="pc-tag">Segurança</span><h3>TrackingYou</h3><p>Rastreamento e bloqueio de veículos.</p><ul><li>Localização em tempo real pelo app (iOS e Android)</li><li>Bloqueio e desbloqueio à distância</li><li>Cerca virtual e alertas antifurto</li></ul><a href="https://www.trackingyou.com.br/?utm_source=carsz&utm_medium=site" target="_blank" rel="noopener" class="btn btn-navy" id="trackBtn">Conhecer a TrackingYou</a></div>
-        <div class="pc"><span class="pc-tag">Tributário</span><h3>Especialista tributário</h3><p>Para motoristas de aplicativo.</p><ul><li>Reforma tributária, MEI e CNPJ</li><li>Diagnóstico do seu caso</li><li>Atendimento em todo o Brasil</li></ul><a href="https://wa.me/5511966114872?text=Tenho%20d%C3%BAvidas%20sobre%20a%20nova%20reforma%2C%20vim%20pelo%20site%20da%20locadora%20Carsz" target="_blank" rel="noopener" class="btn btn-amber" data-esp="parceiros" id="especialista">Falar com o especialista</a></div>
+        <div class="pc pc-lo"><div class="pc-brand">LOOVI <small>executivo autorizado</small></div><span class="pc-tag">Seguro</span><h3>Seguro Loovi</h3><p>Somos executivos autorizados Loovi.</p><ul><li>Frota Carsz coberta pelo seguro Loovi</li><li>Mais cupons de desconto</li><li>Experiência real com sinistros</li></ul><a href="https://loovi.com.br/RighsZwkyHtratasR3eMsg?utm_source=escvir&utm_medium=meusite" target="_blank" rel="noopener sponsored" class="btn btn-amber">Cotar meu seguro</a></div>
+        <div class="pc pc-tr"><div class="pc-brand"><span class="pin"></span>TrackingYou</div><span class="pc-tag">Segurança</span><h3>TrackingYou</h3><p>Rastreamento e bloqueio de veículos.</p><ul><li>Localização em tempo real pelo app (iOS e Android)</li><li>Bloqueio e desbloqueio à distância</li><li>Cerca virtual e alertas antifurto</li></ul><a href="https://www.trackingyou.com.br/?utm_source=carsz&utm_medium=site" target="_blank" rel="noopener" class="btn btn-navy" id="trackBtn">Conhecer a TrackingYou</a></div>
+        <div class="pc pc-es"><div class="pc-brand">CARSZ · parceiro</div><span class="pc-tag">Tributário</span><h3>Especialista tributário</h3><p>Para motoristas de aplicativo.</p><ul><li>Reforma tributária, MEI e CNPJ</li><li>Diagnóstico do seu caso</li><li>Atendimento em todo o Brasil</li></ul><a href="https://wa.me/5511966114872?text=Tenho%20d%C3%BAvidas%20sobre%20a%20nova%20reforma%2C%20vim%20pelo%20site%20da%20locadora%20Carsz" target="_blank" rel="noopener" class="btn btn-amber" data-esp="parceiros" id="especialista">Falar com o especialista</a></div>
       </div>
     </div>
   </section>
@@ -440,7 +466,7 @@
   <section id="loovi">
     <div class="wrap lv-grid">
       <div>
-        <div class="eyebrow" style="background:rgba(255,184,0,0.12);border-color:rgba(255,184,0,0.3);color:#FFB800">Executivos autorizados Loovi</div>
+        <div class="eyebrow" style="background:rgba(132,250,172,0.14);border-color:rgba(132,250,172,0.4);color:#84FAAC">Executivos autorizados Loovi</div>
         <h2>Seguro Loovi para o seu carro também</h2>
         <p>A frota da Carsz é coberta pelo seguro Loovi e nós somos <b>executivos autorizados Loovi</b>, com experiência real em sinistros. Se você tem carro próprio, faça uma cotação do seu seguro com a gente — com ou sem aluguel na Carsz.</p>
         <a href="https://loovi.com.br/RighsZwkyHtratasR3eMsg?utm_source=escvir&utm_medium=meusite" target="_blank" rel="noopener sponsored" class="btn btn-amber" id="looviBtn">Cotar meu seguro</a>
