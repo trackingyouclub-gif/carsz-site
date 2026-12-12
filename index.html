@@ -56,7 +56,7 @@
   .hero{position:relative;min-height:100svh;display:flex;align-items:center;overflow:hidden;background:var(--navy);}
   #roadCanvas{position:absolute;inset:0;width:100%;height:100%;}
   .hero-overlay{position:absolute;inset:0;background:linear-gradient(180deg, rgba(11,21,38,0.55) 0%, rgba(11,21,38,0.35) 45%, rgba(11,21,38,0.92) 100%);}
-  .hero-content{position:relative;z-index:2;width:100%;padding:140px 0 90px;}
+  .hero-content{position:relative;z-index:2;width:100%;padding:140px 24px 90px;}
   .eyebrow{display:inline-flex;align-items:center;gap:9px;background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.16);padding:8px 16px;border-radius:999px;font-size:13px;font-weight:600;color:#fff;margin-bottom:26px;backdrop-filter:blur(6px);}
   .eyebrow .pulse{width:7px;height:7px;border-radius:50%;background:var(--green);animation:pulse 1.8s infinite;}
   @keyframes pulse{0%,100%{opacity:1;}50%{opacity:.3;}}
@@ -152,9 +152,9 @@
   #frota{background:var(--bg);}
 
   /* ---------- Depoimentos ---------- */
-  #depoimentos{background:var(--bg);}
+  #depoimentos{background:#fff;}
   .testimonials{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;}
-  .t-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:0;overflow:hidden;box-shadow:var(--shadow);}
+  .t-card{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:0;overflow:hidden;}
   .t-body{padding:24px;}
   .t-stars{color:var(--amber-dark);font-size:14px;margin-bottom:12px;letter-spacing:2px;}
   .t-card p.quote{font-size:14.5px;color:var(--ink-soft);margin-bottom:16px;}
@@ -268,6 +268,27 @@
   .lv-card .app-list b{color:#fff;}
   @media (max-width:800px){ .lv-grid{grid-template-columns:1fr;gap:28px;} #loovi{padding:64px 0;} }
 
+  /* ---------- Seção TrackingYou ---------- */
+  #trackingyou{background:#fff;padding:90px 0;scroll-margin-top:80px;}
+  .ty-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;}
+  .ty-eyebrow{display:inline-block;background:rgba(47,175,98,.12);border:1px solid rgba(47,175,98,.4);color:#2A9B57;font-size:12px;font-weight:700;padding:6px 14px;border-radius:999px;}
+  #trackingyou h2{font-size:clamp(30px,4vw,44px);margin:14px 0;color:#222;}
+  #trackingyou .ty-txt p{color:var(--ink-soft);font-size:17px;margin-bottom:24px;}
+  .ty-btns{display:flex;gap:12px;flex-wrap:wrap;}
+  .btn-ty{background:#2FAF62;color:#fff;} .btn-ty:hover{background:#2A9B57;transform:translateY(-2px);}
+  .btn-ty-o{background:transparent;color:#333;border:2px solid #333;} .btn-ty-o:hover{background:#333;color:#fff;}
+  .ty-card{background:#222;border-radius:20px;padding:28px;color:#fff;position:relative;overflow:hidden;}
+  .ty-card:after{content:"";position:absolute;right:-70px;top:-70px;width:200px;height:200px;border-radius:50%;border:2px solid rgba(47,175,98,.25);box-shadow:0 0 0 22px rgba(47,175,98,.06);pointer-events:none;}
+  .ty-card h3{font-size:19px;margin-bottom:16px;position:relative;z-index:1;}
+  .ty-g{display:grid;grid-template-columns:1fr 1fr;gap:12px;position:relative;z-index:1;}
+  .ty-it{background:#2c2c2c;border:1px solid #3a3a3a;border-radius:14px;padding:16px;}
+  .ty-ic{width:36px;height:36px;border-radius:10px;background:rgba(47,175,98,.18);color:#2FAF62;display:flex;align-items:center;justify-content:center;margin-bottom:10px;}
+  .ty-ic svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;}
+  .ty-it b{display:block;font-size:15px;margin-bottom:4px;}
+  .ty-it span{font-size:13px;color:#cfcfcf;line-height:1.45;display:block;}
+  .ty-foot{margin-top:16px;font-size:12.5px;color:#9a9a9a;text-align:center;position:relative;z-index:1;}
+  @media (max-width:800px){ .ty-grid{grid-template-columns:1fr;gap:28px;} #trackingyou{padding:64px 0;} .ty-card{order:2;} .ty-g{gap:10px;} .ty-card{padding:20px;} .ty-it{padding:12px;} .ty-it b{font-size:14px;} .ty-it span{font-size:12px;} .ty-ic{width:32px;height:32px;margin-bottom:8px;} }
+
   /* ---------- Cores das marcas parceiras ---------- */
   .pc{position:relative;overflow:hidden;}
   .pc-brand{display:flex;align-items:center;gap:8px;margin-bottom:16px;font-weight:800;letter-spacing:.5px;font-size:19px;}
@@ -314,13 +335,13 @@
       <a href="#como-funciona">Como funciona</a>
       <a href="#beneficios">Vantagens</a>
       <a href="#frota">Apps</a>
-      <a href="#parceiros" style="color:#FFB800;font-weight:700">Parceiros</a>
       <a href="#depoimentos">Depoimentos</a>
+      <a href="#parceiros" style="color:#FFB800;font-weight:700">Parceiros</a>
       <a href="#faq">Dúvidas</a>
     </nav>
     <div class="nav-actions">
-      <a href="https://manutencao.carsz.com.br/motorista.html" target="_blank" rel="noopener" class="btn btn-driver">Área do Motorista</a>
-      <a href="https://manutencao.carsz.com.br/cliente.html" target="_blank" rel="noopener" class="btn btn-amber">ALUGAR AGORA</a>
+      <a href="https://manutencao.carsz.com.br/motorista.html" target="_blank" rel="noopener" class="btn btn-driver" data-ev="menu_motorista">Área do Motorista</a>
+      <a href="https://manutencao.carsz.com.br/cliente.html" target="_blank" rel="noopener" class="btn btn-amber" data-ev="alugar_menu">ALUGAR AGORA</a>
     </div>
   </div>
 </header>
@@ -335,7 +356,7 @@
       <h1 class="reveal in">Seu carro pra rodar,<br>sem <span>burocracia</span> nenhuma.</h1>
       <p class="lead reveal in">Alugue um carro pronto pra trabalhar com Uber, 99 e apps de entrega. Documentação e IPVA por nossa conta, seguro total e assistência 24h — você entra e roda.</p>
       <div class="hero-ctas reveal in">
-        <a href="https://manutencao.carsz.com.br/cliente.html" target="_blank" rel="noopener" class="btn btn-amber">Alugar agora</a>
+        <a href="https://manutencao.carsz.com.br/cliente.html" target="_blank" rel="noopener" class="btn btn-amber" data-ev="alugar_topo">Alugar agora</a>
         <span class="hero-price">A partir de <strong>R$ 649</strong>/semana · Km ilimitado</span>
       </div>
       <div class="trust-row reveal in">
@@ -415,7 +436,7 @@
         <div class="benefit-card"><div class="plate-mini"><span class="flag"></span>SEG</div><h3>Seguro total</h3><p>Cobertura completa do veículo contra colisão, roubo e furto — rode tranquilo, sem se preocupar em arcar sozinho com imprevistos.</p></div>
         <div class="benefit-card"><div class="plate-mini"><span class="flag"></span>SUP</div><h3>Assistência 24h</h3><p>Guincho, chaveiro e suporte disponíveis a qualquer hora, todos os dias — inclusive de madrugada e fins de semana.</p></div>
         <div class="benefit-card"><div class="plate-mini"><span class="flag"></span>APP</div><h3>App do Motorista</h3><p>Seu canal direto com a CARSZ, na palma da mão:</p><ul class="app-list"><li>Acesso rápido, 24h por dia</li><li>Tudo do seu aluguel em um só lugar</li><li>Solicitações sem fila e sem burocracia</li><li>Atendimento mais ágil</li></ul></div>
-        <div class="benefit-card"><div class="plate-mini"><span class="flag"></span>+</div><h3>Parceiros Carsz</h3><p>Seguro Loovi, especialista tributário e TrackingYou (rastreamento e bloqueio), para você e para o seu carro.</p><a href="#parceiros" class="btn btn-amber esp-btn">Conhecer os parceiros</a></div>
+        <div class="benefit-card"><div class="plate-mini"><span class="flag"></span>+</div><h3>Parceiros Carsz</h3><p>Seguro Loovi, especialista tributário e TrackingYou (rastreamento e bloqueio), para você e para o seu carro.</p><a href="#parceiros" class="btn btn-amber esp-btn" data-ev="vantagens_parceiros">Conhecer os parceiros</a></div>
       </div>
     </div>
   </section>
@@ -443,38 +464,6 @@
         </div>
       </div>
       <p class="platforms-disclaimer">Uber, 99 e inDrive são marcas registradas de suas respectivas empresas. A Carsz não possui vínculo, parceria ou afiliação oficial com essas plataformas.</p>
-    </div>
-  </section>
-
-  <!-- PARCEIROS -->
-  <section id="parceiros">
-    <div class="wrap">
-      <div class="section-head center reveal">
-        <div class="eyebrow" style="background:rgba(255,184,0,0.12);border-color:rgba(255,184,0,0.3);color:var(--amber-dark);">Parceiros Carsz</div>
-        <h2 style="color:var(--navy);">Serviços para quem vive de dirigir</h2>
-        <p>Além do aluguel, a Carsz reúne parceiros para proteger e organizar o seu trabalho. Abertos a qualquer motorista, com ou sem carro locado.</p>
-      </div>
-      <div class="pc-grid reveal">
-        <div class="pc pc-lo"><div class="pc-brand">LOOVI <small>executivo autorizado</small></div><span class="pc-tag">Seguro</span><h3>Seguro Loovi</h3><p>Somos executivos autorizados Loovi.</p><ul><li>Frota Carsz coberta pelo seguro Loovi</li><li>Mais cupons de desconto</li><li>Experiência real com sinistros</li></ul><a href="https://loovi.com.br/RighsZwkyHtratasR3eMsg?utm_source=escvir&utm_medium=meusite" target="_blank" rel="noopener sponsored" class="btn btn-amber">Cotar meu seguro</a></div>
-        <div class="pc pc-tr"><div class="pc-brand"><span class="pin"></span>TrackingYou</div><span class="pc-tag">Segurança</span><h3>TrackingYou</h3><p>Rastreamento e bloqueio de veículos.</p><ul><li>Localização em tempo real pelo app (iOS e Android)</li><li>Bloqueio e desbloqueio à distância</li><li>Cerca virtual e alertas antifurto</li></ul><a href="https://www.trackingyou.com.br/?utm_source=carsz&utm_medium=site" target="_blank" rel="noopener" class="btn btn-navy" id="trackBtn">Conhecer a TrackingYou</a></div>
-        <div class="pc pc-es"><div class="pc-brand">CARSZ · parceiro</div><span class="pc-tag">Tributário</span><h3>Especialista tributário</h3><p>Para motoristas de aplicativo.</p><ul><li>Reforma tributária, MEI e CNPJ</li><li>Diagnóstico do seu caso</li><li>Atendimento em todo o Brasil</li></ul><a href="https://wa.me/5511966114872?text=Tenho%20d%C3%BAvidas%20sobre%20a%20nova%20reforma%2C%20vim%20pelo%20site%20da%20locadora%20Carsz" target="_blank" rel="noopener" class="btn btn-amber" data-esp="parceiros" id="especialista">Falar com o especialista</a></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- SEGURO LOOVI -->
-  <section id="loovi">
-    <div class="wrap lv-grid">
-      <div>
-        <div class="eyebrow" style="background:rgba(132,250,172,0.14);border-color:rgba(132,250,172,0.4);color:#84FAAC">Executivos autorizados Loovi</div>
-        <h2>Seguro Loovi para o seu carro também</h2>
-        <p>A frota da Carsz é coberta pelo seguro Loovi e nós somos <b>executivos autorizados Loovi</b>, com experiência real em sinistros. Se você tem carro próprio, faça uma cotação do seu seguro com a gente — com ou sem aluguel na Carsz.</p>
-        <a href="https://loovi.com.br/RighsZwkyHtratasR3eMsg?utm_source=escvir&utm_medium=meusite" target="_blank" rel="noopener sponsored" class="btn btn-amber" id="looviBtn">Cotar meu seguro</a>
-      </div>
-      <div class="lv-card">
-        <h3>Por que cotar com a Carsz?</h3>
-        <ul class="app-list lv-list"><li><b>Executivo autorizado Loovi</b> — atendimento direto com quem é autorizado pela Loovi a oferecer e orientar o seu seguro.</li><li><b>Mais cupons de desconto Loovi</b> — o nosso volume de vendas nos garante muito mais cupons de desconto da Loovi. Peça a sua cotação e confira.</li><li><b>Experiência real com sinistros</b> — convivemos com sinistros na nossa própria frota, então sabemos na prática o que fazer quando acontece.</li><li><b>Orientação do começo ao fim</b> — conhecemos o passo a passo e te ajudamos a não ficar perdido na hora que mais precisa.</li><li><b>Quem entende o motorista de aplicativo</b> — atendemos motoristas de app todos os dias e conhecemos a sua rotina e os seus riscos.</li><li><b>Para qualquer motorista</b> — com ou sem carro locado na Carsz.</li></ul>
-      </div>
     </div>
   </section>
 
@@ -524,7 +513,64 @@
           <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></div>
           <div><strong>carsz.adm@gmail.com</strong><span>Para dúvidas gerais</span></div>
         </div>
-        <a href="https://manutencao.carsz.com.br/cliente.html" target="_blank" rel="noopener" class="btn btn-amber">Alugar agora</a>
+        <a href="https://manutencao.carsz.com.br/cliente.html" target="_blank" rel="noopener" class="btn btn-amber" data-ev="alugar_cta">Alugar agora</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PARCEIROS -->
+  <section id="parceiros">
+    <div class="wrap">
+      <div class="section-head center reveal">
+        <div class="eyebrow" style="background:rgba(255,184,0,0.12);border-color:rgba(255,184,0,0.3);color:var(--amber-dark);">Parceiros Carsz</div>
+        <h2 style="color:var(--navy);">Serviços para quem vive de dirigir</h2>
+        <p>Além do aluguel, a Carsz reúne parceiros para proteger e organizar o seu trabalho. Abertos a qualquer motorista, com ou sem carro locado.</p>
+      </div>
+      <div class="pc-grid reveal">
+        <div class="pc pc-lo"><div class="pc-brand">LOOVI <small>executivo autorizado</small></div><span class="pc-tag">Seguro</span><h3>Seguro Loovi</h3><p>Somos executivos autorizados Loovi.</p><ul><li>Frota Carsz coberta pelo seguro Loovi</li><li>Mais cupons de desconto</li><li>Experiência real com sinistros</li></ul><a href="https://loovi.com.br/RighsZwkyHtratasR3eMsg?utm_source=escvir&utm_medium=meusite" target="_blank" rel="noopener sponsored" class="btn btn-amber" data-ev="card_loovi">Cotar meu seguro</a></div>
+        <div class="pc pc-tr"><div class="pc-brand"><span class="pin"></span>TrackingYou</div><span class="pc-tag">Segurança</span><h3>TrackingYou</h3><p>Rastreamento e bloqueio de veículos.</p><ul><li>Localização em tempo real pelo app (iOS e Android)</li><li>Bloqueio e desbloqueio à distância</li><li>Cerca virtual e alertas antifurto</li></ul><a href="https://www.trackingyou.com.br/?utm_source=carsz&utm_medium=site" target="_blank" rel="noopener" class="btn btn-navy" id="trackBtn" data-ev="card_trackingyou">Conhecer a TrackingYou</a></div>
+        <div class="pc pc-es"><div class="pc-brand">CARSZ · parceiro</div><span class="pc-tag">Tributário</span><h3>Especialista tributário</h3><p>Para motoristas de aplicativo.</p><ul><li>Reforma tributária, MEI e CNPJ</li><li>Diagnóstico do seu caso</li><li>Atendimento em todo o Brasil</li></ul><a href="https://wa.me/5511966114872?text=Tenho%20d%C3%BAvidas%20sobre%20a%20nova%20reforma%2C%20vim%20pelo%20site%20da%20locadora%20Carsz" target="_blank" rel="noopener" class="btn btn-amber" data-esp="parceiros" id="especialista" data-ev="card_especialista">Falar com o especialista</a></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEGURO LOOVI -->
+  <section id="loovi">
+    <div class="wrap lv-grid">
+      <div>
+        <div class="eyebrow" style="background:rgba(132,250,172,0.14);border-color:rgba(132,250,172,0.4);color:#84FAAC">Executivos autorizados Loovi</div>
+        <h2>Seguro Loovi para o seu carro também</h2>
+        <p>A frota da Carsz é coberta pelo seguro Loovi e nós somos <b>executivos autorizados Loovi</b>, com experiência real em sinistros. Se você tem carro próprio, faça uma cotação do seu seguro com a gente — com ou sem aluguel na Carsz.</p>
+        <a href="https://loovi.com.br/RighsZwkyHtratasR3eMsg?utm_source=escvir&utm_medium=meusite" target="_blank" rel="noopener sponsored" class="btn btn-amber" id="looviBtn" data-ev="loovi_secao">Cotar meu seguro</a>
+      </div>
+      <div class="lv-card">
+        <h3>Por que cotar com a Carsz?</h3>
+        <ul class="app-list lv-list"><li><b>Executivo autorizado Loovi</b> — atendimento direto com quem é autorizado pela Loovi a oferecer e orientar o seu seguro.</li><li><b>Mais cupons de desconto Loovi</b> — o nosso volume de vendas nos garante muito mais cupons de desconto da Loovi. Peça a sua cotação e confira.</li><li><b>Experiência real com sinistros</b> — convivemos com sinistros na nossa própria frota, então sabemos na prática o que fazer quando acontece.</li><li><b>Orientação do começo ao fim</b> — conhecemos o passo a passo e te ajudamos a não ficar perdido na hora que mais precisa.</li><li><b>Quem entende o motorista de aplicativo</b> — atendemos motoristas de app todos os dias e conhecemos a sua rotina e os seus riscos.</li><li><b>Para qualquer motorista</b> — com ou sem carro locado na Carsz.</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRACKINGYOU -->
+  <section id="trackingyou">
+    <div class="wrap ty-grid reveal">
+      <div class="ty-card">
+        <h3>O que você acompanha pelo app</h3>
+        <div class="ty-g">
+          <div class="ty-it"><div class="ty-ic"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div><b>Tempo real</b><span>Localização do veículo no mapa, a qualquer hora.</span></div>
+          <div class="ty-it"><div class="ty-ic"><svg viewBox="0 0 24 24"><path d="M12 3v9"/><path d="M6.3 6.8a8 8 0 1 0 11.4 0"/></svg></div><b>Bloqueio à distância</b><span>Bloqueie e desbloqueie pelo celular.</span></div>
+          <div class="ty-it"><div class="ty-ic"><svg viewBox="0 0 24 24"><path d="M4 4h4M16 4h4M4 20h4M16 20h4M4 4v4M20 4v4M4 20v-4M20 20v-4"/><circle cx="12" cy="12" r="2.5"/></svg></div><b>Cerca virtual</b><span>Alerta quando o carro sai (ou entra) de uma área.</span></div>
+          <div class="ty-it"><div class="ty-ic"><svg viewBox="0 0 24 24"><path d="M4 18c3-9 6-3 8-8s5-4 8-6"/><circle cx="4" cy="18" r="1.5"/><circle cx="20" cy="4" r="1.5"/></svg></div><b>Histórico de trajetos</b><span>Rotas, paradas e velocidade para consultar.</span></div>
+        </div>
+        <div class="ty-foot">Equipamento homologado Anatel · instalação por técnicos credenciados</div>
+      </div>
+      <div class="ty-txt">
+        <span class="ty-eyebrow">Rastreamento TrackingYou</span>
+        <h2>Seu carro sempre na palma da mão</h2>
+        <p>Rastreador com app para iOS e Android: veja onde o veículo está, bloqueie à distância e receba alerta se algo sair do normal. Para o seu carro ou para a frota inteira.</p>
+        <div class="ty-btns">
+          <a href="https://wa.me/5511975837457?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Carsz%20e%20quero%20cotar%20um%20rastreador." target="_blank" rel="noopener" class="btn btn-ty" data-ev="ty_cotacao">Pedir cotação</a>
+          <a href="https://www.trackingyou.com.br/?utm_source=carsz&utm_medium=site" target="_blank" rel="noopener" class="btn btn-ty-o" data-ev="ty_plataforma">Conhecer a plataforma</a>
+        </div>
       </div>
     </div>
   </section>
@@ -585,7 +631,7 @@
           <div class="faq-a"><p>O valor é informado no atendimento, de acordo com o seu caso. <strong>Conversar não gera compromisso.</strong></p></div>
         </div>
       </div>
-      <div class="esp-cta"><a href="https://wa.me/5511966114872?text=Tenho%20d%C3%BAvidas%20sobre%20a%20nova%20reforma%2C%20vim%20pelo%20site%20da%20locadora%20Carsz" target="_blank" rel="noopener" class="btn btn-amber" data-esp="faq">Falar com o especialista</a></div>
+      <div class="esp-cta"><a href="https://wa.me/5511966114872?text=Tenho%20d%C3%BAvidas%20sobre%20a%20nova%20reforma%2C%20vim%20pelo%20site%20da%20locadora%20Carsz" target="_blank" rel="noopener" class="btn btn-amber" data-esp="faq" data-ev="faq_especialista">Falar com o especialista</a></div>
     </div>
   </section>
 </main>
@@ -603,6 +649,7 @@
           <li><a href="#como-funciona">Como funciona</a></li>
           <li><a href="#beneficios">Vantagens</a></li>
           <li><a href="#frota">Apps</a></li>
+          <li><a href="#depoimentos">Depoimentos</a></li>
           <li><a href="#parceiros">Parceiros</a></li>
           <li><a href="#faq">Dúvidas</a></li>
         </ul>
@@ -915,6 +962,20 @@
       .then(function(r){ return r.json(); }).then(function(d){ clearTimeout(t); if(d&&d.erro){ b.disabled=false; b.textContent='Continuar no WhatsApp'; return erro(d.erro); } location.href=wa(nome,d&&d.codigo); })
       .catch(function(){ clearTimeout(t); location.href=wa(nome,''); });  // se o registro falhar, o contato não se perde: abre o WhatsApp mesmo assim
   });
+})();
+// ---- Contagem de cliques e visualizações (sem dados pessoais): ajuda a comparar quais botões e seções funcionam ----
+(function(){
+  var SB='https://otbkqfeeduljwegafhcy.supabase.co', KEY='sb_publishable_Ffa53jlirD451vuribGEiw_O9D_cMH2', VER='ordem2';
+  var disp=(window.innerWidth<800)?'celular':'desktop';
+  function enviar(tipo,alvo){ try{ fetch(SB+'/rest/v1/rpc/site_evento',{method:'POST',keepalive:true,headers:{'Content-Type':'application/json',apikey:KEY,Authorization:'Bearer '+KEY},body:JSON.stringify({p_tipo:tipo,p_alvo:alvo,p_disp:disp,p_versao:VER})}).catch(function(){}); }catch(e){} }
+  document.addEventListener('click',function(ev){ var a=ev.target&&ev.target.closest?ev.target.closest('[data-ev]'):null; if(a) enviar('click',a.getAttribute('data-ev')); });
+  var vistos={}; try{ vistos=JSON.parse(sessionStorage.getItem('cz_ev')||'{}'); }catch(e){}
+  function visto(k){ if(vistos[k]) return; vistos[k]=1; try{ sessionStorage.setItem('cz_ev',JSON.stringify(vistos)); }catch(e){} enviar('view',k); }
+  visto('pagina');
+  if('IntersectionObserver' in window){
+    var ob=new IntersectionObserver(function(es){ es.forEach(function(x){ if(x.isIntersecting){ ob.unobserve(x.target); visto('sec_'+x.target.id); } }); },{threshold:.25});
+    ['depoimentos','contato','parceiros','loovi','trackingyou'].forEach(function(id){ var el=document.getElementById(id); if(el) ob.observe(el); });
+  }
 })();
 </script>
 
