@@ -229,6 +229,20 @@
     section{padding:76px 0;}
     .step{gap:16px;}
   }
+  /* ---------- modal do especialista ---------- */
+  .esp-ov{position:fixed;inset:0;z-index:500;background:rgba(11,21,38,.65);display:none;align-items:center;justify-content:center;padding:18px;}
+  .esp-ov.on{display:flex;}
+  .esp-box{background:#fff;border-radius:18px;max-width:420px;width:100%;padding:26px 24px;box-shadow:0 30px 70px -20px rgba(0,0,0,.55);position:relative;}
+  .esp-box h3{font-size:22px;color:var(--navy);margin-bottom:6px;}
+  .esp-box p.sub{color:var(--ink-soft);font-size:14px;margin-bottom:16px;}
+  .esp-box label{display:block;font-size:13px;font-weight:600;margin:0 0 5px;}
+  .esp-box input[type=text],.esp-box input[type=tel]{width:100%;border:1.5px solid #cfd6de;border-radius:10px;padding:12px;font:inherit;font-size:16px;margin-bottom:12px;}
+  .esp-box input:focus{outline:none;border-color:var(--amber);}
+  .esp-lgpd{display:flex;gap:9px;align-items:flex-start;font-size:12.5px;color:var(--ink-soft);margin:2px 0 14px;}
+  .esp-lgpd input{margin-top:3px;accent-color:#E5A400;}
+  .esp-box .btn{width:100%;}
+  .esp-err{color:#b91c1c;font-size:13px;margin:-4px 0 10px;display:none;}
+  .esp-x{position:absolute;right:12px;top:8px;background:none;border:none;font-size:26px;cursor:pointer;color:#6b7280;}
   #especialista{scroll-margin-top:110px;}
   .esp-btn{margin-top:16px;padding:11px 20px;font-size:14px;}
   @media (prefers-reduced-motion:reduce){
@@ -351,7 +365,7 @@
         <div class="benefit-card"><div class="plate-mini"><span class="flag"></span>SEG</div><h3>Seguro total</h3><p>Cobertura completa do veículo contra colisão, roubo e furto — rode tranquilo, sem se preocupar em arcar sozinho com imprevistos.</p></div>
         <div class="benefit-card"><div class="plate-mini"><span class="flag"></span>SUP</div><h3>Assistência 24h</h3><p>Guincho, chaveiro e suporte disponíveis a qualquer hora, todos os dias — inclusive de madrugada e fins de semana.</p></div>
         <div class="benefit-card"><div class="plate-mini"><span class="flag"></span>APP</div><h3>App do Motorista</h3><p>Seu canal direto com a CARSZ, na palma da mão:</p><ul class="app-list"><li>Acesso rápido, 24h por dia</li><li>Tudo do seu aluguel em um só lugar</li><li>Solicitações sem fila e sem burocracia</li><li>Atendimento mais ágil</li></ul></div>
-        <div class="benefit-card" id="especialista"><div class="plate-mini"><span class="flag"></span>TRIB</div><h3>Especialista tributário</h3><p>Para qualquer motorista de aplicativo, mesmo sem ser cliente da Carsz. Tire suas dúvidas sobre a nova reforma tributária:</p><ul class="app-list"><li>Diagnóstico do seu caso</li><li>Organização e documentos (CNPJ, ganhos e despesas)</li><li>Acompanhamento conforme a regulamentação</li></ul><a href="https://wa.me/5511966114872?text=Tenho%20d%C3%BAvidas%20sobre%20a%20nova%20reforma%2C%20vim%20pelo%20site%20da%20locadora%20Carsz" target="_blank" rel="noopener" class="btn btn-amber esp-btn">Falar com o especialista</a></div>
+        <div class="benefit-card" id="especialista"><div class="plate-mini"><span class="flag"></span>TRIB</div><h3>Especialista tributário</h3><p>Para qualquer motorista de aplicativo, mesmo sem ser cliente da Carsz. Tire suas dúvidas sobre a nova reforma tributária:</p><ul class="app-list"><li>Diagnóstico do seu caso</li><li>Organização e documentos (CNPJ, ganhos e despesas)</li><li>Acompanhamento conforme a regulamentação</li></ul><a href="https://wa.me/5511966114872?text=Tenho%20d%C3%BAvidas%20sobre%20a%20nova%20reforma%2C%20vim%20pelo%20site%20da%20locadora%20Carsz" target="_blank" rel="noopener" class="btn btn-amber esp-btn" data-esp="cartao">Falar com o especialista</a></div>
       </div>
     </div>
   </section>
@@ -489,7 +503,7 @@
           <div class="faq-a"><p>O valor é informado no atendimento, de acordo com o seu caso. <strong>Conversar não gera compromisso.</strong></p></div>
         </div>
       </div>
-      <div class="esp-cta"><a href="https://wa.me/5511966114872?text=Tenho%20d%C3%BAvidas%20sobre%20a%20nova%20reforma%2C%20vim%20pelo%20site%20da%20locadora%20Carsz" target="_blank" rel="noopener" class="btn btn-amber">Falar com o especialista</a></div>
+      <div class="esp-cta"><a href="https://wa.me/5511966114872?text=Tenho%20d%C3%BAvidas%20sobre%20a%20nova%20reforma%2C%20vim%20pelo%20site%20da%20locadora%20Carsz" target="_blank" rel="noopener" class="btn btn-amber" data-esp="faq">Falar com o especialista</a></div>
     </div>
   </section>
 </main>
@@ -531,6 +545,18 @@
   </div>
 </footer>
 
+<div class="esp-ov" id="espOv" role="dialog" aria-modal="true" aria-labelledby="espT"><div class="esp-box">
+  <button class="esp-x" type="button" id="espX" aria-label="Fechar">×</button>
+  <h3 id="espT">Falar com o especialista</h3>
+  <p class="sub">Deixe seu nome e WhatsApp para o especialista já te atender pelo nome.</p>
+  <form id="espF" novalidate>
+    <label for="espN">Seu nome</label><input type="text" id="espN" autocomplete="name" maxlength="80">
+    <label for="espC">Seu WhatsApp (com DDD)</label><input type="tel" id="espC" inputmode="numeric" autocomplete="tel" placeholder="(11) 90000-0000" maxlength="20">
+    <div class="esp-lgpd"><input type="checkbox" id="espL"><label for="espL" style="font-weight:400;margin:0">Concordo em ser contatado pelo especialista pelo WhatsApp e que meu nome e telefone sejam usados para esse atendimento (LGPD).</label></div>
+    <div class="esp-err" id="espE"></div>
+    <button class="btn btn-amber" type="submit" id="espB">Continuar no WhatsApp</button>
+  </form>
+</div></div>
 <script>
   document.getElementById('year').textContent = new Date().getFullYear();
 
@@ -782,6 +808,31 @@
     if(!reduceMotion) requestAnimationFrame(frame);
   }
   frame();
+
+// ---- Especialista tributário: registra o contato e abre o WhatsApp com o código de atendimento ----
+(function(){
+  var SB='https://otbkqfeeduljwegafhcy.supabase.co', KEY='sb_publishable_Ffa53jlirD451vuribGEiw_O9D_cMH2', FONE='5511966114872';
+  var ov=document.getElementById('espOv'); if(!ov) return; var org='site';
+  var f=document.getElementById('espF'), n=document.getElementById('espN'), c=document.getElementById('espC'), l=document.getElementById('espL'), e=document.getElementById('espE'), b=document.getElementById('espB');
+  function abrir(o){ org=o||'site'; e.style.display='none'; b.disabled=false; b.textContent='Continuar no WhatsApp'; ov.classList.add('on'); setTimeout(function(){ n.focus(); },50); }
+  function fechar(){ ov.classList.remove('on'); }
+  function erro(t){ e.textContent=t; e.style.display='block'; }
+  function wa(nome,cod){ var t='Tenho dúvidas sobre a nova reforma, vim pelo site da locadora Carsz.'+(nome?' Meu nome é '+nome+'.':'')+(cod?' Código de atendimento: '+cod:''); return 'https://wa.me/'+FONE+'?text='+encodeURIComponent(t); }
+  document.querySelectorAll('[data-esp]').forEach(function(a){ a.addEventListener('click',function(ev){ ev.preventDefault(); abrir(a.getAttribute('data-esp')); }); });
+  document.getElementById('espX').addEventListener('click',fechar);
+  ov.addEventListener('click',function(ev){ if(ev.target===ov) fechar(); });
+  document.addEventListener('keydown',function(ev){ if(ev.key==='Escape') fechar(); });
+  c.addEventListener('input',function(){ var d=c.value.replace(/\D/g,'').slice(0,11); c.value=d.length>7?'('+d.slice(0,2)+') '+d.slice(2,7)+'-'+d.slice(7):d.length>2?'('+d.slice(0,2)+') '+d.slice(2):d; });
+  f.addEventListener('submit',function(ev){
+    ev.preventDefault(); var nome=n.value.trim(), cel=c.value.replace(/\D/g,'');
+    if(nome.length<2) return erro('Informe seu nome'); if(cel.length!==10&&cel.length!==11) return erro('Informe o WhatsApp com DDD'); if(!l.checked) return erro('Marque a autorização para continuar');
+    e.style.display='none'; b.disabled=true; b.textContent='Abrindo o WhatsApp…';
+    var ctl=window.AbortController?new AbortController():null, t=setTimeout(function(){ if(ctl) ctl.abort(); },5000);
+    fetch(SB+'/rest/v1/rpc/esp_lead_criar',{method:'POST',headers:{'Content-Type':'application/json',apikey:KEY,Authorization:'Bearer '+KEY},body:JSON.stringify({p_nome:nome,p_celular:cel,p_origem:org}),signal:ctl?ctl.signal:undefined})
+      .then(function(r){ return r.json(); }).then(function(d){ clearTimeout(t); if(d&&d.erro){ b.disabled=false; b.textContent='Continuar no WhatsApp'; return erro(d.erro); } location.href=wa(nome,d&&d.codigo); })
+      .catch(function(){ clearTimeout(t); location.href=wa(nome,''); });  // se o registro falhar, o contato não se perde: abre o WhatsApp mesmo assim
+  });
+})();
 </script>
 
 </body>
